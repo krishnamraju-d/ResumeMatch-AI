@@ -1,5 +1,15 @@
 # ResumeMatch AI
 
+**An AI resume tailor that rewrites your resume for a specific job — without inventing anything.**
+
+![Python](https://img.shields.io/badge/Python-3.10+-blue?logo=python&logoColor=white)
+![Streamlit](https://img.shields.io/badge/Streamlit-App-FF4B4B?logo=streamlit&logoColor=white)
+![Gemini](https://img.shields.io/badge/Google-Gemini-4285F4?logo=google&logoColor=white)
+![Ollama](https://img.shields.io/badge/Ollama-Local_LLM-black)
+
+<!-- Add a screenshot: upload an image to the repo, then uncomment the next line -->
+<!-- ![ResumeMatch AI screenshot](screenshot.png) -->
+
 Tailors your resume to a specific job description - for **any field**
 (data, software, healthcare, finance, marketing, education, operations...).
 It rebuilds the resume instead of swapping one word:
@@ -56,7 +66,7 @@ resume text     ──> resume_model.py sections -> entries -> bullets
                     fact_validator  whole-resume safety check
 ```
 
-## Evaluation (numbers for your slides)
+## Evaluation
 
 ```bash
 python tools/evaluate.py
@@ -66,7 +76,7 @@ Runs the resume against 4 job types (healthcare data analyst, ML engineer,
 marketing analyst, registered nurse) at all 3 strengths and writes
 `outputs/evaluation.md`: ATS before/after, % of bullets rewritten, unsafe
 rewrites blocked, and "trap" skills leaked (the goal is 0).
-`outputs/evaluation_examples.md` has before/after pairs for slides.
+`outputs/evaluation_examples.md` has before/after pairs.
 
 ## Tests
 
@@ -76,3 +86,8 @@ python -m pytest tests -q
 
 The tests use a fake AI that deliberately tries to invent a tool and a
 number, to prove the checks catch it.
+
+## Author
+
+**V J Krishnam Raju Danthuluri** — M.S. Data Science, UMBC
+[GitHub](https://github.com/krishnamraju-d) · [LinkedIn](https://linkedin.com/in/krishnamraju-danthuluri)
