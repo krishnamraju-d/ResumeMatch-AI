@@ -1,0 +1,17 @@
+Data Analyst - Healthcare Operations
+About the role
+We are looking for a Data Analyst to join our Revenue Cycle team and partner with cross-functional stakeholders.
+Responsibilities
+- Build and maintain dashboards in Tableau and Power BI to monitor KPIs
+- Write complex SQL queries against Snowflake to analyze claims data
+- Develop ETL pipelines and ensure data quality across sources
+- Communicate insights to non-technical stakeholders
+- Perform A/B testing and statistical analysis to support decisions
+Requirements
+- Bachelor's degree in a quantitative field
+- 2+ years of experience with SQL and Python
+- Experience with data visualization tools such as Tableau or Power BI
+- Strong communication and problem-solving skills
+Preferred Qualifications
+- Knowledge of HIPAA and healthcare claims
+- Experience with dbt, Airflow or Azure Data Factory

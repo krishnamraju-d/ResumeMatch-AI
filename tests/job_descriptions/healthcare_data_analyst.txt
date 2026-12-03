@@ -1,0 +1,24 @@
+Healthcare Data Analyst
+Healthcare / Revenue Cycle Analytics
+
+About the role
+We are hiring a Healthcare Data Analyst to support our Revenue Cycle team and partner with cross-functional stakeholders across finance and operations.
+
+Responsibilities
+- Build and maintain Power BI dashboards to monitor KPIs such as denial rates, claim status and payment delays
+- Write complex SQL queries to analyze healthcare claims data
+- Develop and maintain ETL pipelines using Azure Data Factory
+- Perform data validation to ensure data quality and reporting accuracy
+- Identify revenue leakage and recommend process improvements
+- Communicate insights to non-technical stakeholders
+
+Requirements
+- Bachelor's degree in Computer Science, Statistics or related field
+- Experience with SQL and Python
+- Experience with Power BI or Tableau
+- Understanding of healthcare claims and revenue cycle
+- Strong communication and problem-solving skills
+
+Preferred Qualifications
+- Experience with Snowflake or dbt
+- Knowledge of HIPAA

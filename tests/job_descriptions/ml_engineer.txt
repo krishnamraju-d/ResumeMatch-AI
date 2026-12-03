@@ -1,0 +1,22 @@
+Machine Learning Engineer - Generative AI
+Technology / AI Products
+
+What you will do
+- Design and build Retrieval-Augmented Generation (RAG) applications using LLMs
+- Implement vector search with embeddings and vector databases such as FAISS
+- Build ML models for classification and anomaly detection
+- Write production-quality Python and deploy models as REST APIs
+- Evaluate model performance and improve accuracy
+- Collaborate with product and engineering teams
+
+Requirements
+- Experience with Python, Scikit-learn and XGBoost
+- Hands-on experience with LangChain and OpenAI APIs
+- Understanding of feature engineering and model evaluation
+- Experience with Git
+- Strong problem-solving skills
+
+Nice to have
+- Docker and Kubernetes
+- AWS SageMaker
+- Experience with PyTorch or TensorFlow

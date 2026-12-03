@@ -1,0 +1,21 @@
+Marketing Analyst
+Marketing / E-commerce
+
+We need a data-driven Marketing Analyst to measure campaign performance and guide spend.
+
+What you will do
+- Analyze campaign performance across email, paid search and social media
+- Build reports and dashboards to track marketing KPIs
+- Run A/B tests and present insights to the marketing team
+- Segment customers and support customer acquisition strategy
+- Automate recurring reporting
+
+Requirements
+- Proficiency in Excel and SQL
+- Experience with data visualization tools (Tableau, Power BI)
+- Experience with Google Analytics
+- Strong storytelling and presentation skills
+
+Nice to have
+- HubSpot or Salesforce CRM
+- Python or R for marketing analytics

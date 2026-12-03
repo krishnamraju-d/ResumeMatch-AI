@@ -1,0 +1,8 @@
+streamlit
+pymupdf
+python-docx
+python-dotenv
+google-genai
+reportlab
+ollama
+pytest

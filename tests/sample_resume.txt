@@ -1,0 +1,58 @@
+ALEX SAMPLE
+Baltimore, MD | alex@example.com
+
+EXPERIENCE
+
+Novus Platform Sep 2023 – July 2025
+Data Analyst Visakhapatnam, IN
+Healthcare Revenue Analytics Pipeline | Azure, SQL, Power BI
+• Built end-to-end data pipeline to process healthcare claims data from multiple sources using Azure Data Factory.
+• Designed SQL-based data warehouse with incremental ETL workflows to handle 40,000+ monthly records.
+• Developed interactive Power BI dashboards to track KPIs such as revenue trends, claim status, and payment delays.
+• Implemented data validation and transformation logic to improve reporting accuracy and reduce inconsistencies.
+• Enabled data-driven decision-making by identifying revenue bottlenecks and optimization opportunities.
+Novus Platform May 2023 – Aug 2023
+Data Analyst Intern Visakhapatnam , IN
+Insurance Claims Anomaly Detection System | Python, XGBoost, Pandas
+• Developed machine learning model to detect anomalies and underpayments in insurance claims data.
+• Performed data preprocessing, feature engineering, and exploratory data analysis on historical claims dataset.
+• Trained XGBoost classifier achieving strong performance in identifying suspicious claim patterns.
+• Automated data extraction and preprocessing using Python scripts, reducing manual effort significantly.
+• Generated insights to support decision-making in claim validation and financial optimization.
+
+PROJECTS
+
+Healthcare Claims Fraud Detection | Python, SQL, Scikit-learn
+• Developed machine learning model to detect fraudulent insurance claims using classification techniques.
+• Performed data cleaning, feature engineering, and exploratory analysis on large healthcare datasets.
+• Trained models including Logistic Regression and XGBoost achieving high precision and recall.
+• Built interactive Power BI dashboard to visualize fraud patterns and risk scores for decision-making.
+
+Intelligent Document Q&A System (RAG) | Python, LangChain, OpenAI, FAISS
+• Built a Retrieval-Augmented Generation (RAG) system to answer user queries from large document datasets.
+• Implemented document chunking, embedding generation, and vector search using FAISS for efficient retrieval.
+• Integrated OpenAI GPT model with LangChain framework to generate context-aware responses.
+• Designed pipeline to improve answer accuracy by combining semantic search with LLM reasoning.
+• Developed simple UI for querying documents and visualizing retrieved sources.
+
+US Accident Data Analysis | Tableau, Python
+• Analyzed large-scale accident dataset and built interactive dashboards.
+• Identified patterns in accident severity, time, and location trends.
+
+SKILLS SUMMARY
+
+Programming & Data Processing Python, SQL, R, Pandas, NumPy, PySpark
+Machine Learning Scikit-learn, XGBoost, Feature Engineering, Model Evaluation
+Business Intelligence Power BI, Tableau, DAX, Excel, Statistical Analysis
+Cloud & Data Engineering AWS (S3, Glue, Lambda), Azure Data Factory, Azure SQL, Microsoft Fabric
+Web Scraping & Automation Selenium, BeautifulSoup, Requests
+Databases MySQL, SQL Server, SQLite
+Tools Git, VS Code, Jupyter, Databricks
+Microsoft 365 Tools SharePoint (basic), Teams, OneDrive, Power Automate
+
+EDUCATION
+
+University of Maryland, Baltimore County Aug 2025 – May 2027 (Expected)
+Master of Science in Data Science Baltimore, MD
+Gandhi Institute of Technology and Management Jun 2021 – Apr 2025
+Bachelor of Technology in Computer Science India
